@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+frontend/build/
+dashboard/build/
+backend/.env
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+dashboard/.env
+dashboard/.env.*
+!dashboard/.env.example
+.DS_Store
+Thumbs.db
+.vscode/

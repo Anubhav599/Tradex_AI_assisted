@@ -1,0 +1,13 @@
+{
+  "scripts": {
+    "dev": "concurrently -k -n website,dashboard,api -c green,blue,yellow \"npm --prefix frontend start\" \"npm --prefix dashboard start\" \"npm --prefix backend start\"",
+    "seed:demo": "npm --prefix backend run seed:demo",
+    "build": "npm --prefix frontend run build && npm --prefix dashboard run build"
+  },
+  "dependencies": {
+    "mongodb": "^7.10.0"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
